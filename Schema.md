@@ -66,7 +66,11 @@ index on genre_id
 | Column Name    | Data Type     | Details |
 | ------------- | ------------- |---------|
 | id | integer | not null, primary key |
-| user_id | integer | not null, primary key |
-| video_id | integer | not null, primary key |
+| user_id | integer | not null, indexed |
+| video_id | integer | not null, indexed |
 |created_at | datetime | not null | 
 | modified_at | datetime | not null |
+
+index on user_id
+
+index on video_id
