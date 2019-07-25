@@ -1,7 +1,7 @@
 # Backend Routes
 
 ## HTML
-* GET / static_pages#root
+* `GET / static_pages#root`
 
 ## API Endpoints
 
