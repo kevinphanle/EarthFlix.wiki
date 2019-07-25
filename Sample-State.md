@@ -4,20 +4,27 @@
           1: {
             id: 1,
             username: "captainhawkeye@hotmail.com",
+            mylistShowId: [1, 2, 5, 21],
+            myListMovieId: [4, 8]
           ,
           2: {
             id: 2,
             body: "deezNutz@gmail.com",
+            mylistShowId: [3, 5],
+            myListMovieId: [6]
           },
           3: {
             id: 3,
             email: "netflixizd0pe@ymail.com",
+            mylistShowId: [9, 2, 13],
+            myListMovieId: [5, 9, 15]
           }
         },
         videos: {
           3: {
             id: 3,
             show_id: 5,
+            genre_ids: [1, 2, 6],
             video_url: "https://www.youtube.com/watch?v=Y7DW8FoW5cw",
             name: "Season 2 Blooper Reel - The Office US",
             description: "The Entire Season 2 Blooper Reel!",
@@ -25,6 +32,7 @@
           11: {
             id: 11,
             show_id: 6,
+            genre_ids: [6],
             video_url: "https://www.youtube.com/watch?v=Tch4v0L0GHA&t=613s",
             name: "The Best Of Ron Swanson (Parks and Recreation)",
             description: "The hero that we don't deserve."
@@ -32,6 +40,7 @@
           15: {
             id: 15,
             show_id: 20,
+            genre_ids: [4, 5],
             video_url: "https://www.youtube.com/watch?v=6Db_8Oyy09w",
             name: "Seth Rogen Breaks Down His Most Iconic Movies | GQ",
             description: "Seth Rogen breaks down his most iconic characters, including his roles in 'The 40-Year-Old Virgin,' 'Superbad,' 'Pineapple Express,' 'Freaks and Geeks,' 'This is the End,' 'The Interview,' 'Observe and Report,' 'Steve Jobs' and 'Long Shot.'"
@@ -40,6 +49,7 @@
         shows: {
           5: {
             id: 5,
+            episode_ids: [1, 6, 11],
             title: "The Office"
             year: 2019,
             rating: 9.3,
@@ -47,6 +57,7 @@
           },
           22: {
             id: 22,
+            episode_ids: [2, 15],
             title: "That 70's Show",
             year: 2012,
             rating: 8.2,
