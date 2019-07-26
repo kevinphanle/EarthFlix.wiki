@@ -20,9 +20,13 @@ The following routes, defined in App, will render components between `NavBar` an
     * `ShowIndex`
         * `ShowRows`
             * `ShowItem`
-* `/watch/(??:show_id??)/:video_id`
+* `/show/:showId`
+    * `Show`
+* `/movie/:movieId`
+    * `Movie`
+* `/watch/:videoId`
     * `Video`
-* `/browse/genres/:genre_id`
+* `/browse/genres/:genreId`
     * `GenreIndex`
         * `ShowRows`
             * `ShowItem`
