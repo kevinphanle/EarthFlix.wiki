@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### users
-* `GET /api/users` - returns the user information
+* `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 
 ### session
@@ -19,6 +19,10 @@
 ### shows
 * `GET /api/shows` - return all shows
 * `GET /api/shows/:id` - return single show's information & episodes
+
+## movies
+* `GET /api/movies` - return all movies
+* `GET /api/movies/:id` - return single movie's information
 
 ### genres
 * `GET /api/genres/:id` - return genre information
